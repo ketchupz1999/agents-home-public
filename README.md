@@ -106,4 +106,4 @@ git -C var/memory -c user.name=Owner -c user.email=owner@example.invalid commit 
 
 ## 许可
 
-代码与随仓库发布的自有素材采用 [MIT License](LICENSE)。依赖和第三方名称保留各自的许可及商标权，参见 [NOTICE](NOTICE.md)。
+代码与随仓库发布的自有素材采用 [MITNC-1.0](LICENSE)。依赖和第三方名称保留各自的许可及商标权，参见 [NOTICE](NOTICE.md)。
